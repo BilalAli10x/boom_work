@@ -1,0 +1,6 @@
+# everything setup.sh installs or downloads
+/tools/
+/chipyard/
+/env.sh
+# logs of your own runs
+/logs/
